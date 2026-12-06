@@ -1,10 +1,14 @@
 ## 👋 About Me
-I'm transitioning into software engineering through self-directed study and practical projects. I have a background in Psychology and over 10 years of experience in language teaching.
+Backend-focused software developer working with Python, TypeScript and JavaScript. My projects explore backend application development, databases, asynchronous processing and AI-driven applications, including retrieval-augmented generation and LLM tool integration.
 
-## 🎯 What I'm Practising
+I also bring over a decade of professional experience in education, with an interest in applying software and AI to educational technology and intelligent learning applications.
+
+## 💻 Technical Interests
+- Backend development and API integration
 - Python and TypeScript
-- Backend development
-- AI/ML and retrieval systems
+- PostgreSQL and relational databases
+- AI applications, LLMs and retrieval systems
+- Application architecture and asynchronous processing
 
 ## 💼 Currently Seeking
-Junior software engineering opportunities, with an interest in backend development and AI/ML.
+Junior backend/software engineering opportunities and small, well-defined development projects.
